@@ -1,8 +1,8 @@
 class Bf16 < Formula
   desc "Official CLI for bf16.ai — run Claude Code, Codex, OpenCode, Goose, and Pi on uncensored 1M-context models"
   homepage "https://bf16.ai"
-  url "https://registry.npmjs.org/bf16ai/-/bf16ai-1.0.0.tgz"
-  sha256 "f8f3822bdc75f4d6fa45ff75325ee501369ef550f67ea2f51ebf1804f10ce2e9"
+  url "https://registry.npmjs.org/bf16ai/-/bf16ai-1.1.0.tgz"
+  sha256 "4913670a563dd5a6e83d7a73f1f7b2c73d0e340063f147ea1e697896080af67c"
   license "MIT"
 
   depends_on "node"
@@ -14,6 +14,6 @@ class Bf16 < Formula
   end
 
   test do
-    assert_match "1.0.0", shell_output("#{bin}/bf16 --version")
+    assert_match "1.1.0", shell_output("#{bin}/bf16 --version")
   end
 end
